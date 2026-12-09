@@ -1,0 +1,25 @@
+# Eclipse workspace
+.metadata/
+.recommenders/
+
+# Java build files
+target/
+*.class
+
+# Logs
+*.log
+logs/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
